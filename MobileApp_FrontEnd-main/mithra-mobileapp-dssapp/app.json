@@ -1,0 +1,82 @@
+{
+  "expo": {
+    "name": "Druvo",
+    "slug": "my-app",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "icon": "./assets/icon.png",
+    "userInterfaceStyle": "light",
+    "newArchEnabled": true,
+    "splash": {
+      "image": "./assets/splash.png",
+      "resizeMode": "contain",
+      "backgroundColor": "#ffffff"
+    },
+    "ios": {
+      "supportsTablet": true,
+      "bundleIdentifier": "com.yourcompany.yourappname",
+      "infoPlist": {
+        "ITSAppUsesNonExemptEncryption": false,
+        "NSLocationWhenInUseUsageDescription": "We need your location to track your journey.",
+        "NSLocationAlwaysUsageDescription": "We need your location to track your journey.",
+        "NSCameraUsageDescription": "We need access to your camera to take pictures."
+      }
+    },
+    "android": {
+      "package": "com.yourcompany.yourappname",
+      "adaptiveIcon": {
+        "foregroundImage": "./assets/adaptive-icon.png",
+        "backgroundColor": "#ffffff"
+      },
+      "permissions": [
+        "ACCESS_FINE_LOCATION",
+        "ACCESS_COARSE_LOCATION",
+        "CAMERA"
+      ]
+    },
+    "web": {
+      "favicon": "./assets/favicon.png"
+    },
+    "extra": {
+      "eas": {
+        "projectId": "9870c98c-6119-4742-b564-af3fe3fad1f9"
+      }
+    },
+    "plugins": [
+      [
+        "expo-camera",
+        {
+          "cameraPermission": "Allow $(PRODUCT_NAME) to access your camera",
+          "microphonePermission": "Allow $(PRODUCT_NAME) to access your microphone",
+          "recordAudioAndroid": true
+        }
+      ],
+      [
+        "expo-notifications",
+        {
+          "icon": "./assets/notification-icon.png",
+          "color": "#ffffff",
+          "mode": "production",
+          "ios": {
+            "sound": true,
+            "badge": true,
+            "alert": true
+          },
+          "android": {
+            "sound": true,
+            "color": "#ffffff",
+            "notificationIcon": "./assets/notification-icon.png",
+            "notificationColor": "#ffffff",
+            "importance": "max",
+            "vibrate": true
+          }
+        }
+      ],
+      "expo-asset"
+    ],
+    "platforms": [
+      "android",
+      "ios"
+    ]
+  }
+}

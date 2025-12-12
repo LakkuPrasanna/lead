@@ -1,0 +1,45 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+
+# Virtual environment
+.venv/
+venv/
+env/
+
+# Django stuff
+db.sqlite3
+media/
+staticfiles/
+*.log
+
+# Environment variables
+.env
+*.env
+
+# IDE and OS files
+.vscode/
+.idea/
+*.swp
+.DS_Store
+
+# Byte-compiled / optimized / DLL files
+*.pyc
+*.pyd
+*.pdb
+*.pyo
+
+# Build and distribution
+build/
+dist/
+*.egg-info/
+
+# Python caches
+*.egg
+.eggs/
+pip-wheel-metadata/
+.wheelhouse/
+
+# Migrations (optional — keep only if needed)
+**/migrations/__pycache__/
